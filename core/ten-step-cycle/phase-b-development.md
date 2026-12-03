@@ -185,7 +185,7 @@ Phase B.2 包含两个阶段的评审：
 | 阶段 | 检查项 | 目的 |
 |------|--------|------|
 | **Phase 1: 规范合规性** | OpenSpec 格式、UPM 同步、架构文档 | 确保符合开发规范 |
-| **Phase 2: 代码质量** | 测试覆盖率、复杂度、安全漏洞 | 确保代码质量 |
+| **Phase 2: 代码质量** | 测试覆盖率、复杂度、安全漏洞、防御平衡 (判据见 [Review Defense Balance](../../conventions/review-defense-balance.md)) | 确保代码质量 |
 
 ### Output
 - Code changes
@@ -348,6 +348,6 @@ git rebase --continue
 
 ---
 
-**Version**: 1.1.0
+**Version**: 1.1.1
 **Created**: 2025-12-13
-**Updated**: 2026-01-20
+**Updated**: 2026-12-03

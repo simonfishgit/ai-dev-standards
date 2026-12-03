@@ -204,6 +204,7 @@ standards/
 | Document Classification | [conventions/document-classification.md](conventions/document-classification.md) |
 | Nomad Docker Registry Auth | [conventions/nomad-docker-registry-auth.md](conventions/nomad-docker-registry-auth.md) |
 | **Configured Gate Authority** | [conventions/configured-gate-authority.md](conventions/configured-gate-authority.md) |
+| Review Defense Balance | [conventions/review-defense-balance.md](conventions/review-defense-balance.md) |
 
 ### Module Extensions
 

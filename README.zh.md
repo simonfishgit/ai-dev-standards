@@ -203,6 +203,7 @@ standards/
 | 命名规范 | [conventions/naming-conventions.md](conventions/naming-conventions.md) |
 | 文档分类 | [conventions/document-classification.md](conventions/document-classification.md) |
 | **已配置闸门的权限归属** | [conventions/configured-gate-authority.md](conventions/configured-gate-authority.md) |
+| 防御平衡判据 | [conventions/review-defense-balance.md](conventions/review-defense-balance.md) |
 
 ### 模块扩展
 
